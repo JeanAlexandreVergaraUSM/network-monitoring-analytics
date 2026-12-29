@@ -6,6 +6,10 @@ __pycache__/
 # C extensions
 *.so
 
+# Packet captures
+*.pcap
+*.pcapng
+
 # Distribution / packaging
 .Python
 build/
