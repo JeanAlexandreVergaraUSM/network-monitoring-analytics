@@ -79,12 +79,10 @@ Discover devices in an authorized local network:
 
 ```bash
 python -m app.agent --interface Ethernet --target 192.168.1.0/24 --authorized
+```
+
 Replace the interface name and target network with your
 own network configuration.
-
-The target must belong to the local interface subnet and
-contain no more than 256 addresses.
-```
 
 The target must belong to the local interface subnet and
 contain no more than 256 addresses.
