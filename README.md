@@ -43,6 +43,8 @@ validated using Scapy, Npcap, and Wireshark on Windows.
 
 - Python 3.12
 - Git
+- Npcap (required for live network discovery on Windows)
+- Wireshark (optional, for packet analysis)
 
 ### Installation
 
