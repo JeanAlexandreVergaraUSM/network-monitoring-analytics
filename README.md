@@ -67,9 +67,20 @@ python -m pip install -e ".[dev]"
 
 ### Usage
 
+List available IPv4 interfaces:
+
 ```bash
-python -m app.agent
+python -m app.agent --list-interfaces
 ```
+
+Discover devices in an authorized local network:
+
+```bash
+python -m app.agent --interface Ethernet --target 192.168.1.0/24 --authorized
+```
+
+The target must belong to the local interface subnet and
+contain no more than 256 addresses.
 
 ### Testing
 
@@ -78,6 +89,17 @@ python -m pytest
 ruff check .
 ruff format --check .
 ```
+## Known Limitations
+
+- IPv4 support only.
+- ARP discovery is limited to the local network segment.
+- Devices that do not respond to ARP may not be discovered.
+- Scan targets are limited to 256 addresses.
+- Live network discovery requires suitable network permissions.
+- ARP responses are not authenticated.
+
+Only scan networks you own or have explicit permission to
+monitor.
 
 ## License
 
