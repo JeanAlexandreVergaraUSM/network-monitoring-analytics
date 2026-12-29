@@ -11,20 +11,31 @@ networking protocols such as ARP and ICMP.
 The main goal is to collect, store, and analyze network metrics
 from authorized local networks.
 
+## Implemented Features
+
+- Automatic detection of active IPv4 network interfaces.
+- IP address and subnet identification.
+- ARP-based device discovery.
+- IP and MAC address extraction.
+- Network scope validation.
+- Explicit scan authorization.
+- Command-line interface.
+- Automated tests with simulated network responses.
+
 ## Planned Features
 
-- IPv4 device discovery using ARP.
-- IP and MAC address identification.
-- RTT and packet loss measurements using ICMP.
-- Historical network metrics.
-- Performance analysis and incident detection.
-- Web-based monitoring dashboard.
+- ICMP-based latency and packet loss measurements.
+- Periodic network monitoring.
+- Historical metrics storage.
+- Statistical performance analysis.
+- Incident detection and alerts.
+- Web-based dashboard.
 - Simulation mode.
 
 ## Current Status
 
-Early development. The initial project structure, monitoring agent,
-and development tools are configured.
+The network discovery module is operational and has been
+validated using Scapy, Npcap, and Wireshark on Windows.
 
 ## Getting Started
 
